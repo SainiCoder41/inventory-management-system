@@ -1,0 +1,9 @@
+# Environment files
+.env
+*.env
+.config.env
+
+# Log files
+*.log
+.debug.log
+.server.log
