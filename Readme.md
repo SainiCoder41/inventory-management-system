@@ -3,3 +3,5 @@ Hii this is a Inventory Management project it is not a simple inventory manageme
 how i t
 
 How are you
+
+Remove inventory feature
